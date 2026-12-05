@@ -15,7 +15,7 @@ assignees: ''
 
 ### Contributor [Guides](https://docs.meshery.io/project/contributing) and [Handbook](https://meshery.io/community#handbook)
 
-- [MeshModel Repository](https://github.com/meshery/meshery/tree/master/server/meshmodel)
+- [MeshModel Repository](https://github.com/meshery/meshery/tree/master/models)
 - 🖥 [MeshModel Overview](https://docs.google.com/presentation/d/1SQMfyu5shjpGKlYONdVzOtd7UYTgLWBcgUvHMLCZ2tY/edit#slide=id.g226f5de5180_19_259)
 - 🙋🏾🙋🏼 Questions: [Discussion Forum](http://discuss.meshery.io) and [Community Slack](http://slack.meshery.io)
 
@@ -35,9 +35,9 @@ While the default shape for new components is a circle, each component should be
 1. Propose a specific visual representation for the relationship. Visual representation examples:
 1.1. [Hierarchical](https://github.com/meshery/meshery/blob/master/.github/assets/images/hierarchical_relationship.png)
 1.1. [Sibling](https://github.com/meshery/meshery/blob/master/.github/assets/images/sibling_relationship.png)
-1.1. [Binding](https://github.com/meshery/meshery/blob/master/.github/assets/images/binding_realtionship.png)
+1.1. [Binding](https://github.com/meshery/meshery/blob/master/.github/assets/images/binding_relationship.png)
 1. Prospose the appropriate relationship type, using one of the predefined set of relationship types or suggest a new relationship where an existing type does not fit.
-1. Create a Relationship Definition (yaml). See the [Relationship Schema](https://github.com/meshery/meshery/tree/master/server/meshmodel/schemas) in MeshModel and [examples]([url](https://github.com/meshery/meshery/tree/master/server/meshmodel/relationships)).
+1. Create a Relationship Definition (yaml). See the [Relationship Schema](https://github.com/meshery/schemas/tree/master/schemas/constructs/v1beta3/relationship) in MeshModel and [examples](https://github.com/meshery/meshery/tree/master/models) in the existing models.
 1. Create a policy for evaluation of the relationship (rego). See examples.
 
 ### Instructions for Policies
